@@ -56,5 +56,4 @@ Koden er kommentert med korte kommentarer og er testet med vedlagt Excel-fil.
 
 ## Oppsummering
 
-Prosjektet viser hvordan rå supportdata kan brukes til å analysere både arbeidsmengde, samtaletid og kundetilfredshet.  
-Målet har vært å lage en løsning som både svarer på oppgaven og presenterer resultatene på en ryddig måte.
+Prosjektet viser hvordan rå supportdata kan brukes til å analysere både arbeidsmengde, samtaletid og kundetilfredshet.
